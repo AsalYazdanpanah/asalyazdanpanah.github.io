@@ -43,3 +43,8 @@ footer{margin:105px 0 50px;gap:16px}
 footer a:first-child{text-decoration:none}
 @media(max-width:850px){header{padding-top:27px}nav{gap:16px}main{margin-top:72px}.home{gap:5%}.row article{padding:0}}
 @media(max-width:700px){html{font-size:106.25%}body{width:89%}header{display:block}nav{margin-top:19px;gap:9px 18px;justify-content:flex-start}main{margin-top:51px}h1{margin-bottom:32px}.row,.home{display:flex;flex-direction:column;gap:12px;align-items:start}.row{margin-bottom:56px}.drawing{max-width:250px;align-self:center;order:-1;margin-bottom:16px}.home figure{width:55%;max-width:224px;align-self:center;margin-bottom:25px;order:-1}.jump{margin:0 0 36px}.home h1{margin-bottom:22px}.row:nth-of-type(even) article{padding:0}.links{gap:16px}footer{margin:64px 0 32px}}
+.drawing svg.ink,.ink-t{display:block;max-width:100%;margin:0;mix-blend-mode:multiply;filter:brightness(1.105) contrast(1.07)}
+.drawing svg.ink-c{width:274px}.drawing svg.ink-m{width:317px}.drawing svg.ink-j{width:264px}
+.intro{display:flex;align-items:center;justify-content:space-between;max-width:940px;margin:-20px 0 46px;gap:15px}
+.intro h1{margin-bottom:38px}.intro .jump{margin:0}.ink-t{width:150px;flex-shrink:0}
+@media(max-width:700px){.drawing svg.ink{max-width:200px}.drawing svg.ink-m{max-width:238px}.intro{margin:0 0 42px;display:block;position:relative}.intro h1{margin-bottom:40px}.ink-t{width:78px;position:absolute;right:4px;top:-18px}}
